@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+@plugin "daisyui";
+@import "@heroui/styles"; 
+
+
+
+.brand-script {
+  font-family: 'Lobster', cursive;
+}
